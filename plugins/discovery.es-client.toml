@@ -1,0 +1,6 @@
+repository = "https://github.com/heroWh/openidea-es-client"
+
+[[versions]]
+version = "1.2.0"
+package = "https://github.com/heroWh/openidea-es-client/releases/download/v1.2.0/discovery.es-client-1.2.0.oiplugin"
+sha256 = "aecdabe775684eb5460c8101eb3159b137ad1fbba2f2936448ce210fd4f5c26d"
