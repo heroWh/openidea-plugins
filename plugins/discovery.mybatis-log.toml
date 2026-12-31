@@ -1,0 +1,6 @@
+repository = "https://github.com/heroWh/openidea-mybatis-log"
+
+[[versions]]
+version = "1.1.0"
+package = "https://github.com/heroWh/openidea-mybatis-log/releases/download/v1.1.0/discovery.mybatis-log-1.1.0.oiplugin"
+sha256 = "8f598d5b8ff990016995823839faff53b9609dabf91cfe526a2757d0b4096e50"
